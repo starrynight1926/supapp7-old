@@ -1,0 +1,5 @@
+[21-Mar-2024 22:03:51 America/Boise] PHP Warning:  require(/home4/sweetsic/public_html/supapp7/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/sweetsic/public_html/supapp7/public/index.php on line 36
+[21-Mar-2024 22:03:51 America/Boise] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/sweetsic/public_html/supapp7/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/sweetsic/public_html/supapp7/public/index.php:36
+Stack trace:
+#0 {main}
+  thrown in /home4/sweetsic/public_html/supapp7/public/index.php on line 36
